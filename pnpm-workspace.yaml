@@ -36,7 +36,7 @@ catalogs:
     '@vueuse/core': 13.9.0
     '@vueuse/integrations': 13.9.0
     ansis: 4.1.0
-    astro: 5.15.9
+    astro: 7.4.7
     chokidar: 4.0.3
     commander: 13.1.0
     concurrently: 9.1.2
@@ -52,7 +52,7 @@ catalogs:
     jsdom: 26.1.0
     microdiff: ^1.5.0
     nanoid: ^5.1.6
-    next: ^15.5.9
+    next: ^15.5.29
     picomatch: ^4.0.2
     postcss: ^8.4.38
     react: ^19.2.3
